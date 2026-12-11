@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-10T18:00:31.441Z",
+  "lastUpdated": "2026-12-11T08:27:42.254Z",
   "marketStatus": {
     "status": "OPEN",
     "volatility": "EXTREME_BULLISH",
     "activeHoliday": "Diwali Extended Holiday Trading Session",
     "total24hVolumeNet": "₹136.42 Cr",
-    "totalActiveShows": 25250,
+    "totalActiveShows": 21507,
     "topGainer": "EETHA (#1 TREND)",
     "marketDominance": "76.4% (Ramayana)",
     "autoRefreshIntervalSec": 30,
-    "lastSync": "11:30:25 pm"
+    "lastSync": "01:57:40 pm"
   },
   "tickerFeed": [
     {
       "symbol": "EETHA",
       "title": "Eetha",
-      "day": "Day 7",
-      "collection": "₹51.68 Cr",
+      "day": "Day 8",
+      "collection": "₹54.76 Cr",
       "change": -10,
       "status": "BULLISH",
       "type": "Active 15D",
@@ -25,7 +25,7 @@
     {
       "symbol": "MAATRUBHUM",
       "title": "Maatrubhumi",
-      "day": "Day 7",
+      "day": "Day 8",
       "collection": "₹28.04 Cr",
       "change": -10,
       "status": "BULLISH",
@@ -35,28 +35,28 @@
     {
       "symbol": "VRUSHAKARM",
       "title": "Vrushakarma",
-      "day": "Day 7",
-      "collection": "₹38.63 Cr",
+      "day": "Day 8",
+      "collection": "₹40.54 Cr",
       "change": 8.5,
       "status": "BULLISH",
       "type": "Active 15D",
       "badge": "Fresh Release"
     },
     {
-      "symbol": "ALIAS-RUKM",
-      "title": "Alias Rukmini",
-      "day": "Day 7",
-      "collection": "₹12.44 Cr",
+      "symbol": "TRAIN",
+      "title": "Train",
+      "day": "Day 8",
+      "collection": "₹9.33 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Active 15D",
       "badge": "Fresh Release"
     },
     {
-      "symbol": "TRAIN",
-      "title": "Train",
-      "day": "Day 7",
-      "collection": "₹9.33 Cr",
+      "symbol": "ALIAS-RUKM",
+      "title": "Alias Rukmini",
+      "day": "Day 8",
+      "collection": "₹12.65 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Active 15D",
@@ -65,8 +65,8 @@
     {
       "symbol": "YEH-PREM-M",
       "title": "Yeh Prem Mol Liya",
-      "day": "Day 14",
-      "collection": "₹23.76 Cr",
+      "day": "Day 15",
+      "collection": "₹23.79 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Active 15D",
@@ -75,38 +75,28 @@
     {
       "symbol": "AAKASAMLO-",
       "title": "Aakasamlo Oka Tara",
-      "day": "Day 21",
-      "collection": "₹51.11 Cr",
+      "day": "Day 22",
+      "collection": "₹51.20 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Holdover 30D",
       "badge": "Fresh Release"
     },
     {
-      "symbol": "GUNMAASTER",
-      "title": "Gunmaaster G9",
-      "day": "Day 14",
-      "collection": "₹22.99 Cr",
+      "symbol": "IDUPU-KAYI",
+      "title": "Idupu Kayitham",
+      "day": "Day 1",
+      "collection": "₹0.39 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Active 15D",
       "badge": "Fresh Release"
     },
     {
-      "symbol": "MAKKAL-KAA",
-      "title": "Makkal Kaavalan",
-      "day": "Day 7",
-      "collection": "₹8.58 Cr",
-      "change": -10,
-      "status": "BEARISH",
-      "type": "Active 15D",
-      "badge": "Fresh Release"
-    },
-    {
-      "symbol": "HAIL-MARY",
-      "title": "Hail Mary",
-      "day": "Day 15",
-      "collection": "₹75.10 Cr",
+      "symbol": "MR-BHAARAT",
+      "title": "Mr Bhaarath",
+      "day": "Day 1",
+      "collection": "₹0.25 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Active 15D",
@@ -115,7 +105,7 @@
     {
       "symbol": "O-M-OPERAT",
       "title": "O.M Operation Mole",
-      "day": "Day 21",
+      "day": "Day 22",
       "collection": "₹6.61 Cr",
       "change": 8.5,
       "status": "BULLISH",
@@ -123,9 +113,49 @@
       "badge": "Fresh Release"
     },
     {
+      "symbol": "GUNMAASTER",
+      "title": "Gunmaaster G9",
+      "day": "Day 15",
+      "collection": "₹23.03 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Active 15D",
+      "badge": "Fresh Release"
+    },
+    {
+      "symbol": "MAKKAL-KAA",
+      "title": "Makkal Kaavalan",
+      "day": "Day 8",
+      "collection": "₹8.87 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Active 15D",
+      "badge": "Fresh Release"
+    },
+    {
+      "symbol": "GANESH-DUS",
+      "title": "Ganesh: Dust to Stardust",
+      "day": "Day 1",
+      "collection": "₹0.05 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Active 15D",
+      "badge": "Fresh Release"
+    },
+    {
+      "symbol": "AMBA",
+      "title": "Amba",
+      "day": "Day 1",
+      "collection": "₹0.03 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Active 15D",
+      "badge": "Fresh Release"
+    },
+    {
       "symbol": "MAYAN-BEYO",
       "title": "Mayan - Beyond The Shadows",
-      "day": "Day 8",
+      "day": "Day 9",
       "collection": "₹0.77 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -133,9 +163,19 @@
       "badge": "Fresh Release"
     },
     {
+      "symbol": "HAIL-MARY",
+      "title": "Hail Mary",
+      "day": "Day 16",
+      "collection": "₹75.10 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Holdover 30D",
+      "badge": "Fresh Release"
+    },
+    {
       "symbol": "BOUMA",
       "title": "Bouma",
-      "day": "Day 29",
+      "day": "Day 30",
       "collection": "₹6.52 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -145,7 +185,7 @@
     {
       "symbol": "ENE-REPEAT",
       "title": "ENE Repeat",
-      "day": "Day 22",
+      "day": "Day 23",
       "collection": "₹33.50 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -155,18 +195,8 @@
     {
       "symbol": "BHOGI",
       "title": "Bhogi",
-      "day": "Day 14",
+      "day": "Day 15",
       "collection": "₹7.32 Cr",
-      "change": -10,
-      "status": "BEARISH",
-      "type": "Active 15D",
-      "badge": "Fresh Release"
-    },
-    {
-      "symbol": "HELLO-KADH",
-      "title": "Hello Kadhal",
-      "day": "Day 7",
-      "collection": "₹0.14 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Active 15D",
@@ -175,7 +205,7 @@
     {
       "symbol": "KING-OF-SA",
       "title": "King of Salangpur",
-      "day": "Day 14",
+      "day": "Day 15",
       "collection": "₹6.20 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -185,7 +215,7 @@
     {
       "symbol": "ITLLU-ARJU",
       "title": "Itllu Arjuna",
-      "day": "Day 28",
+      "day": "Day 29",
       "collection": "₹4.94 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -195,18 +225,38 @@
     {
       "symbol": "GODZILLA-M",
       "title": "Godzilla Minus Zero",
-      "day": "Day 21",
-      "collection": "₹6.81 Cr",
+      "day": "Day 22",
+      "collection": "₹6.85 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Holdover 30D",
       "badge": "Fresh Release"
     },
     {
+      "symbol": "HELLO-KADH",
+      "title": "Hello Kadhal",
+      "day": "Day 8",
+      "collection": "₹0.14 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Active 15D",
+      "badge": "Fresh Release"
+    },
+    {
       "symbol": "DONGA-NAA-",
       "title": "Donga Naa Koduku",
-      "day": "Day 28",
+      "day": "Day 29",
       "collection": "₹8.50 Cr",
+      "change": -10,
+      "status": "BEARISH",
+      "type": "Holdover 30D",
+      "badge": "Fresh Release"
+    },
+    {
+      "symbol": "APPAKUTTY",
+      "title": "Appakutty",
+      "day": "Day 22",
+      "collection": "₹4.79 Cr",
       "change": -10,
       "status": "BEARISH",
       "type": "Holdover 30D",
@@ -215,7 +265,7 @@
     {
       "symbol": "COSMIC-SAM",
       "title": "Cosmic Samson",
-      "day": "Day 14",
+      "day": "Day 15",
       "collection": "₹3.61 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -223,19 +273,9 @@
       "badge": "Fresh Release"
     },
     {
-      "symbol": "APPAKUTTY",
-      "title": "Appakutty",
-      "day": "Day 21",
-      "collection": "₹4.79 Cr",
-      "change": -10,
-      "status": "BEARISH",
-      "type": "Holdover 30D",
-      "badge": "Fresh Release"
-    },
-    {
       "symbol": "BRINDAVIHA",
       "title": "Brindavihari",
-      "day": "Day 21",
+      "day": "Day 22",
       "collection": "₹3.10 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -245,7 +285,7 @@
     {
       "symbol": "BACHELOR-P",
       "title": "Bachelor Party D'eux",
-      "day": "Day 22",
+      "day": "Day 23",
       "collection": "₹0.70 Cr",
       "change": -10,
       "status": "BEARISH",
@@ -259,20 +299,20 @@
     "poster": "https://cdn.sacnilk.com/image/movie/2026/13828.jpg",
     "subtitle": "Fresh Release | Pan-India | Released 2026-12-04",
     "releaseDate": "2026-12-04",
-    "daysInTheaters": 7,
+    "daysInTheaters": 8,
     "sentiment": "TRENDING #1 (Trending BMS Accumulation)",
     "orderBlockVerdict": "Fresh Release",
     "liveVelocity": {
-      "ticketsPerMin": 46,
+      "ticketsPerMin": 28,
       "inrPerSecond": 29250,
-      "baseIndiaNetCr": 51.68,
-      "baseWorldwideCr": 67.7
+      "baseIndiaNetCr": 54.76,
+      "baseWorldwideCr": 74.98
     },
     "keyMetrics": {
-      "indiaNet": "₹51.68 Cr",
+      "indiaNet": "₹54.76 Cr",
       "indiaGross": "₹55.52 Cr",
       "overseasGross": "₹8.33 Cr+",
-      "worldwideTotal": "₹67.70 Cr+",
+      "worldwideTotal": "₹74.98 Cr+",
       "showCount": "3,063",
       "avgOccupancy": "45%"
     },
@@ -395,7 +435,7 @@
       {
         "label": "TOTAL FOOTFALLS",
         "value": "Tracking Live",
-        "sub": "Day 7 cumulative admissions"
+        "sub": "Day 8 cumulative admissions"
       },
       {
         "label": "NEXT-DAY ADVANCE",
@@ -404,24 +444,24 @@
       },
       {
         "label": "BMS TICKET PACE",
-        "value": "46 Tix / Min",
-        "sub": "Active BMS Buzz Signals: 6"
+        "value": "28 Tix / Min",
+        "sub": "Active BMS Buzz Signals: 3"
+      },
+      {
+        "label": "Pinkvilla Verified",
+        "value": "Eetha Opening Week Box Office: Shraddha Kapoor starrer records SUPERB hold, nets Rs 51 crore in 7 days"
+      },
+      {
+        "label": "Pinkvilla Verified",
+        "value": "Eetha Opening Week Box Office: Shraddha Kapoor starrer records SUPERB hold, nets Rs 51 ..."
       },
       {
         "label": "Bollywood Hungama Verified",
         "value": "Eetha Box Office Day 6: Shraddha Kapoor film collects Rs. 5.94 crores on Wednesday; Rs. 50 crore milestone within reach"
       },
       {
-        "label": "Bollywood Hungama Verified",
-        "value": "Eetha Box Office Day 6: Shraddha Kapoor film collects Rs. 5.94 crores on Wednesday; Rs. 50 crore milestone within reach"
-      },
-      {
-        "label": "Bollywood Hungama Verified",
-        "value": "Eetha Box Office Day 6: Shraddha Kapoor film collects Rs. 5.94 crores on Wednesday; Rs. 50 crore milestone within reach"
-      },
-      {
-        "label": "Bollywood Hungama Verified",
-        "value": "Eetha Box Office Day 6: Shraddha Kapoor film collects Rs. 5.94 crores on Wednesday; Rs. 50 crore milestone within reach"
+        "label": "Pinkvilla Verified",
+        "value": "Eetha Opening Week Box Office: Shraddha Kapoor starrer records SUPERB hold, nets Rs 51 crore in 7 days"
       }
     ]
   },
@@ -431,20 +471,20 @@
       "title": "Eetha",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/13828.jpg",
       "releaseDate": "2026-12-04",
-      "dayCount": 7,
+      "dayCount": 8,
       "category": "Pan-India",
       "classification": "Last 15 Days",
       "sentiment": "BULLISH",
       "orderBlock": "Trending BMS Accumulation",
       "verdict": "Fresh Release",
-      "dayNet": "₹1.41 Cr*",
-      "totalNet": "₹51.68 Cr",
-      "worldwide": "₹67.70 Cr",
-      "baseNetNum": 51.68,
-      "baseWwNum": 67.7,
-      "ticketsPerMin": 46,
+      "dayNet": "₹1.01 Cr*",
+      "totalNet": "₹54.76 Cr",
+      "worldwide": "₹74.98 Cr",
+      "baseNetNum": 54.76,
+      "baseWwNum": 74.98,
+      "ticketsPerMin": 28,
       "dayChange": -10,
-      "shows": 4019,
+      "shows": 2844,
       "occupancy": 45,
       "dominantMarket": "Pan-India",
       "supportLevel": "₹0.94 Cr",
@@ -455,8 +495,8 @@
         1.01,
         1.34
       ],
-      "trendScore": 183.58,
-      "bmsBuzzSignals": 6,
+      "trendScore": 155.98,
+      "bmsBuzzSignals": 3,
       "googleTrending": false
     },
     {
@@ -464,7 +504,7 @@
       "title": "Maatrubhumi",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/12293.jpg",
       "releaseDate": "2026-12-04",
-      "dayCount": 7,
+      "dayCount": 8,
       "category": "Pan-India",
       "classification": "Last 15 Days",
       "sentiment": "BULLISH",
@@ -475,7 +515,7 @@
       "worldwide": "₹36.44 Cr",
       "baseNetNum": 28.04,
       "baseWwNum": 36.44,
-      "ticketsPerMin": 55,
+      "ticketsPerMin": 39,
       "dayChange": -10,
       "shows": 3587,
       "occupancy": 45,
@@ -488,8 +528,8 @@
         0.92,
         1.23
       ],
-      "trendScore": 180.78,
-      "bmsBuzzSignals": 7,
+      "trendScore": 149.78,
+      "bmsBuzzSignals": 3,
       "googleTrending": false
     },
     {
@@ -497,20 +537,20 @@
       "title": "Vrushakarma",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14505.jpg",
       "releaseDate": "2026-12-04",
-      "dayCount": 7,
+      "dayCount": 8,
       "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BULLISH",
       "orderBlock": "Trending BMS Accumulation",
       "verdict": "Fresh Release",
-      "dayNet": "₹0.88 Cr*",
-      "totalNet": "₹38.63 Cr",
-      "worldwide": "₹50.00 Cr",
-      "baseNetNum": 38.63,
-      "baseWwNum": 50,
-      "ticketsPerMin": 9,
+      "dayNet": "₹0.49 Cr*",
+      "totalNet": "₹40.54 Cr",
+      "worldwide": "₹55.67 Cr",
+      "baseNetNum": 40.54,
+      "baseWwNum": 55.67,
+      "ticketsPerMin": 5,
       "dayChange": 8.5,
-      "shows": 1168,
+      "shows": 689,
       "occupancy": 24,
       "dominantMarket": "Regional",
       "supportLevel": "₹1.83 Cr",
@@ -521,40 +561,7 @@
         1.96,
         2.61
       ],
-      "trendScore": 114.71,
-      "bmsBuzzSignals": 0,
-      "googleTrending": false
-    },
-    {
-      "id": "alias-rukmini-2026",
-      "title": "Alias Rukmini",
-      "poster": "https://cdn.sacnilk.com/image/movie/2026/14707.jpg",
-      "releaseDate": "2026-12-04",
-      "dayCount": 7,
-      "category": "Regional",
-      "classification": "Last 15 Days",
-      "sentiment": "BEARISH",
-      "orderBlock": "Distribution Plateau",
-      "verdict": "Fresh Release",
-      "dayNet": "₹0.92 Cr*",
-      "totalNet": "₹12.44 Cr",
-      "worldwide": "₹16.39 Cr",
-      "baseNetNum": 12.44,
-      "baseWwNum": 16.39,
-      "ticketsPerMin": 10,
-      "dayChange": -10,
-      "shows": 1458,
-      "occupancy": 24,
-      "dominantMarket": "Regional",
-      "supportLevel": "₹0.50 Cr",
-      "resistanceLevel": "₹20 Cr Net",
-      "budgetRecovery": "Tracking Live",
-      "sparkline": [
-        0.28,
-        0.53,
-        0.71
-      ],
-      "trendScore": 96.64,
+      "trendScore": 109.46,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -563,7 +570,7 @@
       "title": "Train",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14713.jpg",
       "releaseDate": "2026-12-04",
-      "dayCount": 7,
+      "dayCount": 8,
       "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
@@ -587,7 +594,40 @@
         0.45,
         0.6
       ],
-      "trendScore": 95.85,
+      "trendScore": 89.85,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
+      "id": "alias-rukmini-2026",
+      "title": "Alias Rukmini",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14707.jpg",
+      "releaseDate": "2026-12-04",
+      "dayCount": 8,
+      "category": "Regional",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.11 Cr*",
+      "totalNet": "₹12.65 Cr",
+      "worldwide": "₹16.39 Cr",
+      "baseNetNum": 12.65,
+      "baseWwNum": 16.39,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 224,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.50 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.28,
+        0.53,
+        0.71
+      ],
+      "trendScore": 87.69,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -596,20 +636,20 @@
       "title": "Yeh Prem Mol Liya",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14226.jpg",
       "releaseDate": "2026-11-27",
-      "dayCount": 14,
+      "dayCount": 15,
       "category": "Pan-India",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
       "orderBlock": "Distribution Plateau",
       "verdict": "Fresh Release",
-      "dayNet": "₹0.18 Cr*",
-      "totalNet": "₹23.76 Cr",
-      "worldwide": "₹32.53 Cr",
-      "baseNetNum": 23.76,
-      "baseWwNum": 32.53,
+      "dayNet": "₹0.03 Cr*",
+      "totalNet": "₹23.79 Cr",
+      "worldwide": "₹32.57 Cr",
+      "baseNetNum": 23.79,
+      "baseWwNum": 32.57,
       "ticketsPerMin": 3,
       "dayChange": -10,
-      "shows": 659,
+      "shows": 165,
       "occupancy": 45,
       "dominantMarket": "Pan-India",
       "supportLevel": "₹0.56 Cr",
@@ -620,7 +660,7 @@
         0.6,
         0.8
       ],
-      "trendScore": 87.4,
+      "trendScore": 84.25,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -629,20 +669,20 @@
       "title": "Aakasamlo Oka Tara",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14598.jpg",
       "releaseDate": "2026-11-20",
-      "dayCount": 21,
+      "dayCount": 22,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
       "orderBlock": "Distribution Plateau",
       "verdict": "Fresh Release",
-      "dayNet": "₹0.34 Cr*",
-      "totalNet": "₹51.11 Cr",
+      "dayNet": "₹0.06 Cr*",
+      "totalNet": "₹51.20 Cr",
       "worldwide": "₹68.65 Cr",
-      "baseNetNum": 51.11,
+      "baseNetNum": 51.2,
       "baseWwNum": 68.65,
-      "ticketsPerMin": 4,
+      "ticketsPerMin": 3,
       "dayChange": -10,
-      "shows": 678,
+      "shows": 136,
       "occupancy": 24,
       "dominantMarket": "Regional",
       "supportLevel": "₹0.39 Cr",
@@ -653,106 +693,73 @@
         0.42,
         0.56
       ],
-      "trendScore": 78.97,
+      "trendScore": 76.65,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
     {
-      "id": "gunmaaster-g9-2026",
-      "title": "Gunmaaster G9",
-      "poster": "https://cdn.sacnilk.com/image/movie/2026/14483.jpg",
-      "releaseDate": "2026-11-27",
-      "dayCount": 14,
-      "category": "Pan-India",
+      "id": "idupu-kayitham-2026",
+      "title": "Idupu Kayitham",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14749.jpg",
+      "releaseDate": "2026-12-11",
+      "dayCount": 1,
+      "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
       "orderBlock": "Distribution Plateau",
       "verdict": "Fresh Release",
-      "dayNet": "₹0.17 Cr*",
-      "totalNet": "₹22.99 Cr",
-      "worldwide": "₹31.14 Cr",
-      "baseNetNum": 22.99,
-      "baseWwNum": 31.14,
+      "dayNet": "₹0.39 Cr*",
+      "totalNet": "₹0.39 Cr",
+      "worldwide": "₹0.54 Cr",
+      "baseNetNum": 0.39,
+      "baseWwNum": 0.54,
       "ticketsPerMin": 4,
       "dayChange": -10,
-      "shows": 811,
-      "occupancy": 45,
-      "dominantMarket": "Pan-India",
-      "supportLevel": "₹0.62 Cr",
-      "resistanceLevel": "₹20 Cr Net",
-      "budgetRecovery": "Tracking Live",
-      "sparkline": [
-        0.35,
-        0.66,
-        0.88
-      ],
-      "trendScore": 68.34,
-      "bmsBuzzSignals": 0,
-      "googleTrending": false
-    },
-    {
-      "id": "makkal-kaavalan-2026",
-      "title": "Makkal Kaavalan",
-      "poster": "https://cdn.sacnilk.com/image/movie/2026/14712.jpg",
-      "releaseDate": "2026-12-04",
-      "dayCount": 7,
-      "category": "Regional",
-      "classification": "Last 15 Days",
-      "sentiment": "BEARISH",
-      "orderBlock": "Distribution Plateau",
-      "verdict": "Fresh Release",
-      "dayNet": "₹0.71 Cr*",
-      "totalNet": "₹8.58 Cr",
-      "worldwide": "₹11.78 Cr",
-      "baseNetNum": 8.58,
-      "baseWwNum": 11.78,
-      "ticketsPerMin": 8,
-      "dayChange": -10,
-      "shows": 1257,
+      "shows": 501,
       "occupancy": 24,
       "dominantMarket": "Regional",
-      "supportLevel": "₹0.20 Cr",
+      "supportLevel": "₹0.27 Cr",
       "resistanceLevel": "₹20 Cr Net",
       "budgetRecovery": "Tracking Live",
       "sparkline": [
-        0.09,
-        0.17,
-        0.23
+        0.16,
+        0.29,
+        0.39
       ],
-      "trendScore": 64.25,
+      "trendScore": 69.76,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
     {
-      "id": "hail-mary-2026",
-      "title": "Hail Mary",
-      "poster": "https://cdn.sacnilk.com/image/movie/2026/14655.jpg",
-      "releaseDate": "2026-11-26",
-      "dayCount": 15,
+      "id": "mr-bhaarath-2026",
+      "title": "Mr Bhaarath",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14754.jpg",
+      "releaseDate": "2026-12-11",
+      "dayCount": 1,
       "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
       "orderBlock": "Distribution Plateau",
       "verdict": "Fresh Release",
-      "dayNet": "₹0.06 Cr*",
-      "totalNet": "₹75.10 Cr",
-      "worldwide": "₹103.12 Cr",
-      "baseNetNum": 75.1,
-      "baseWwNum": 103.12,
+      "dayNet": "₹0.25 Cr*",
+      "totalNet": "₹0.25 Cr",
+      "worldwide": "₹0.34 Cr",
+      "baseNetNum": 0.25,
+      "baseWwNum": 0.34,
       "ticketsPerMin": 3,
       "dayChange": -10,
-      "shows": 255,
+      "shows": 530,
       "occupancy": 24,
       "dominantMarket": "Regional",
       "supportLevel": "₹0.20 Cr",
       "resistanceLevel": "₹20 Cr Net",
       "budgetRecovery": "Tracking Live",
       "sparkline": [
-        0.03,
-        0.06,
-        0.08
+        0.1,
+        0.19,
+        0.25
       ],
-      "trendScore": 64.04,
+      "trendScore": 69.19,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -761,7 +768,7 @@
       "title": "O.M Operation Mole",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14482.jpg",
       "releaseDate": "2026-11-20",
-      "dayCount": 21,
+      "dayCount": 22,
       "category": "Pan-India",
       "classification": "Holdover Benchmark",
       "sentiment": "BULLISH",
@@ -790,11 +797,143 @@
       "googleTrending": false
     },
     {
+      "id": "gunmaaster-g9-2026",
+      "title": "Gunmaaster G9",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14483.jpg",
+      "releaseDate": "2026-11-27",
+      "dayCount": 15,
+      "category": "Pan-India",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.03 Cr*",
+      "totalNet": "₹23.03 Cr",
+      "worldwide": "₹31.20 Cr",
+      "baseNetNum": 23.03,
+      "baseWwNum": 31.2,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 226,
+      "occupancy": 45,
+      "dominantMarket": "Pan-India",
+      "supportLevel": "₹0.62 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.35,
+        0.66,
+        0.88
+      ],
+      "trendScore": 62.06,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
+      "id": "makkal-kaavalan-2026",
+      "title": "Makkal Kaavalan",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14712.jpg",
+      "releaseDate": "2026-12-04",
+      "dayCount": 8,
+      "category": "Regional",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.15 Cr*",
+      "totalNet": "₹8.87 Cr",
+      "worldwide": "₹11.78 Cr",
+      "baseNetNum": 8.87,
+      "baseWwNum": 11.78,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 293,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.20 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.09,
+        0.17,
+        0.23
+      ],
+      "trendScore": 57.12,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
+      "id": "ganesh-dust-to-stardust-2026",
+      "title": "Ganesh: Dust to Stardust",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14769.jpg",
+      "releaseDate": "2026-12-11",
+      "dayCount": 1,
+      "category": "Regional",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.05 Cr*",
+      "totalNet": "₹0.05 Cr",
+      "worldwide": "₹0.07 Cr",
+      "baseNetNum": 0.05,
+      "baseWwNum": 0.07,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 439,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.20 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.02,
+        0.04,
+        0.05
+      ],
+      "trendScore": 55.6,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
+      "id": "amba-2026",
+      "title": "Amba",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14765.jpg",
+      "releaseDate": "2026-12-11",
+      "dayCount": 1,
+      "category": "Regional",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.03 Cr*",
+      "totalNet": "₹0.03 Cr",
+      "worldwide": "₹0.04 Cr",
+      "baseNetNum": 0.03,
+      "baseWwNum": 0.04,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 260,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.20 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.01,
+        0.02,
+        0.03
+      ],
+      "trendScore": 55.16,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
       "id": "mayan-beyond-the-shadows-2026",
       "title": "Mayan - Beyond The Shadows",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14711.jpg",
       "releaseDate": "2026-12-03",
-      "dayCount": 8,
+      "dayCount": 9,
       "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
@@ -818,7 +957,40 @@
         0.58,
         0.77
       ],
-      "trendScore": 54.75,
+      "trendScore": 53.25,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
+      "id": "hail-mary-2026",
+      "title": "Hail Mary",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14655.jpg",
+      "releaseDate": "2026-11-26",
+      "dayCount": 16,
+      "category": "Regional",
+      "classification": "Holdover Benchmark",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.06 Cr*",
+      "totalNet": "₹75.10 Cr",
+      "worldwide": "₹103.12 Cr",
+      "baseNetNum": 75.1,
+      "baseWwNum": 103.12,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 255,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.20 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.03,
+        0.06,
+        0.08
+      ],
+      "trendScore": 51.54,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -827,7 +999,7 @@
       "title": "Bouma",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14563.jpg",
       "releaseDate": "2026-11-12",
-      "dayCount": 29,
+      "dayCount": 30,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -851,7 +1023,7 @@
         3.28,
         0.22
       ],
-      "trendScore": 46.88,
+      "trendScore": 48.38,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -860,7 +1032,7 @@
       "title": "ENE Repeat",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14501.jpg",
       "releaseDate": "2026-11-19",
-      "dayCount": 22,
+      "dayCount": 23,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -893,7 +1065,7 @@
       "title": "Bhogi",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14648.jpg",
       "releaseDate": "2026-11-27",
-      "dayCount": 14,
+      "dayCount": 15,
       "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
@@ -917,40 +1089,7 @@
         0.67,
         0.89
       ],
-      "trendScore": 44.75,
-      "bmsBuzzSignals": 0,
-      "googleTrending": false
-    },
-    {
-      "id": "hello-kadhal-2026",
-      "title": "Hello Kadhal",
-      "poster": "https://cdn.sacnilk.com/image/movie/2026/14710.jpg",
-      "releaseDate": "2026-12-04",
-      "dayCount": 7,
-      "category": "Regional",
-      "classification": "Last 15 Days",
-      "sentiment": "BEARISH",
-      "orderBlock": "Distribution Plateau",
-      "verdict": "Fresh Release",
-      "dayNet": "₹0.14 Cr*",
-      "totalNet": "₹0.14 Cr",
-      "worldwide": "₹0.19 Cr",
-      "baseNetNum": 0.14,
-      "baseWwNum": 0.19,
-      "ticketsPerMin": 3,
-      "dayChange": -10,
-      "shows": 507,
-      "occupancy": 24,
-      "dominantMarket": "Regional",
-      "supportLevel": "₹0.20 Cr",
-      "resistanceLevel": "₹20 Cr Net",
-      "budgetRecovery": "Tracking Live",
-      "sparkline": [
-        0.06,
-        0.11,
-        0.14
-      ],
-      "trendScore": 38.14,
+      "trendScore": 41.75,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -959,7 +1098,7 @@
       "title": "King of Salangpur",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14657.jpg",
       "releaseDate": "2026-11-27",
-      "dayCount": 14,
+      "dayCount": 15,
       "category": "Regional",
       "classification": "Last 15 Days",
       "sentiment": "BEARISH",
@@ -983,7 +1122,7 @@
         0.6,
         0.11
       ],
-      "trendScore": 38.11,
+      "trendScore": 35.11,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -992,7 +1131,7 @@
       "title": "Itllu Arjuna",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14562.jpg",
       "releaseDate": "2026-11-13",
-      "dayCount": 28,
+      "dayCount": 29,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -1025,17 +1164,17 @@
       "title": "Godzilla Minus Zero",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14602.jpg",
       "releaseDate": "2026-11-20",
-      "dayCount": 21,
+      "dayCount": 22,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
       "orderBlock": "Distribution Plateau",
       "verdict": "Fresh Release",
       "dayNet": "₹0.32 Cr*",
-      "totalNet": "₹6.81 Cr",
-      "worldwide": "₹8.72 Cr",
-      "baseNetNum": 6.81,
-      "baseWwNum": 8.72,
+      "totalNet": "₹6.85 Cr",
+      "worldwide": "₹9.41 Cr",
+      "baseNetNum": 6.85,
+      "baseWwNum": 9.41,
       "ticketsPerMin": 4,
       "dayChange": -10,
       "shows": 594,
@@ -1049,7 +1188,40 @@
         0.2,
         0.26
       ],
-      "trendScore": 30.46,
+      "trendScore": 30.51,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
+      "id": "hello-kadhal-2026",
+      "title": "Hello Kadhal",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14710.jpg",
+      "releaseDate": "2026-12-04",
+      "dayCount": 8,
+      "category": "Regional",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.14 Cr*",
+      "totalNet": "₹0.14 Cr",
+      "worldwide": "₹0.19 Cr",
+      "baseNetNum": 0.14,
+      "baseWwNum": 0.19,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 507,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.20 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.06,
+        0.11,
+        0.14
+      ],
+      "trendScore": 25.64,
       "bmsBuzzSignals": 0,
       "googleTrending": false
     },
@@ -1058,7 +1230,7 @@
       "title": "Donga Naa Koduku",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14565.jpg",
       "releaseDate": "2026-11-13",
-      "dayCount": 28,
+      "dayCount": 29,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -1087,44 +1259,11 @@
       "googleTrending": false
     },
     {
-      "id": "cosmic-samson-2026",
-      "title": "Cosmic Samson",
-      "poster": "https://cdn.sacnilk.com/image/movie/2026/14653.jpg",
-      "releaseDate": "2026-11-27",
-      "dayCount": 14,
-      "category": "Regional",
-      "classification": "Last 15 Days",
-      "sentiment": "BEARISH",
-      "orderBlock": "Distribution Plateau",
-      "verdict": "Fresh Release",
-      "dayNet": "₹0.03 Cr*",
-      "totalNet": "₹3.61 Cr",
-      "worldwide": "₹4.96 Cr",
-      "baseNetNum": 3.61,
-      "baseWwNum": 4.96,
-      "ticketsPerMin": 3,
-      "dayChange": -10,
-      "shows": 200,
-      "occupancy": 24,
-      "dominantMarket": "Regional",
-      "supportLevel": "₹0.20 Cr",
-      "resistanceLevel": "₹20 Cr Net",
-      "budgetRecovery": "Tracking Live",
-      "sparkline": [
-        0.08,
-        0.15,
-        0.2
-      ],
-      "trendScore": 18.8,
-      "bmsBuzzSignals": 0,
-      "googleTrending": false
-    },
-    {
       "id": "appakutty-2026",
       "title": "Appakutty",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14604.jpg",
       "releaseDate": "2026-11-20",
-      "dayCount": 21,
+      "dayCount": 22,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -1153,11 +1292,44 @@
       "googleTrending": false
     },
     {
+      "id": "cosmic-samson-2026",
+      "title": "Cosmic Samson",
+      "poster": "https://cdn.sacnilk.com/image/movie/2026/14653.jpg",
+      "releaseDate": "2026-11-27",
+      "dayCount": 15,
+      "category": "Regional",
+      "classification": "Last 15 Days",
+      "sentiment": "BEARISH",
+      "orderBlock": "Distribution Plateau",
+      "verdict": "Fresh Release",
+      "dayNet": "₹0.03 Cr*",
+      "totalNet": "₹3.61 Cr",
+      "worldwide": "₹4.96 Cr",
+      "baseNetNum": 3.61,
+      "baseWwNum": 4.96,
+      "ticketsPerMin": 3,
+      "dayChange": -10,
+      "shows": 200,
+      "occupancy": 24,
+      "dominantMarket": "Regional",
+      "supportLevel": "₹0.20 Cr",
+      "resistanceLevel": "₹20 Cr Net",
+      "budgetRecovery": "Tracking Live",
+      "sparkline": [
+        0.08,
+        0.15,
+        0.2
+      ],
+      "trendScore": 15.8,
+      "bmsBuzzSignals": 0,
+      "googleTrending": false
+    },
+    {
       "id": "brindavihari-2026",
       "title": "Brindavihari",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14502.jpg",
       "releaseDate": "2026-11-20",
-      "dayCount": 21,
+      "dayCount": 22,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -1190,7 +1362,7 @@
       "title": "Bachelor Party D'eux",
       "poster": "https://cdn.sacnilk.com/image/movie/2026/14593.jpg",
       "releaseDate": "2026-11-19",
-      "dayCount": 22,
+      "dayCount": 23,
       "category": "Regional",
       "classification": "Holdover Benchmark",
       "sentiment": "BEARISH",
@@ -1220,10 +1392,15 @@
     }
   ],
   "verificationReport": {
-    "lastVerifiedIST": "2026-12-10 11:30:25 pm IST",
+    "lastVerifiedIST": "2026-12-11 01:57:40 pm IST",
     "schedule": "Twice Daily (12:00 PM IST & 09:30 PM IST)",
     "lifecyclePolicy": "Auto-Add Weekly (<15d) | Active 15d | Auto-Remove >30d | Ranked by Collection + BMS/Search Buzz",
-    "autoDiscoveredNew": [],
+    "autoDiscoveredNew": [
+      "Idupu Kayitham (Day 1, ₹0.39 Cr)",
+      "Ganesh: Dust to Stardust (Day 1, ₹0.05 Cr)",
+      "Amba (Day 1, ₹0.03 Cr)",
+      "Mr Bhaarath (Day 1, ₹0.25 Cr)"
+    ],
     "autoRemovedOver30d": [],
     "googleTrendsCheckedCount": 10,
     "sourcesChecked": [
@@ -1232,14 +1409,14 @@
         "domain": "sacnilk.com",
         "directStatus": 200,
         "rssStatus": 200,
-        "headlineCount": 123
+        "headlineCount": 111
       },
       {
         "name": "Bollywood Hungama",
         "domain": "bollywoodhungama.com",
         "directStatus": 200,
         "rssStatus": 200,
-        "headlineCount": 270
+        "headlineCount": 273
       },
       {
         "name": "Box Office India",
@@ -1253,73 +1430,73 @@
         "domain": "koimoi.com",
         "directStatus": 403,
         "rssStatus": 200,
-        "headlineCount": 135
+        "headlineCount": 142
       },
       {
         "name": "Pinkvilla",
         "domain": "pinkvilla.com",
         "directStatus": 200,
         "rssStatus": 200,
-        "headlineCount": 141
+        "headlineCount": 136
       }
     ],
-    "totalSignalsCollected": 692,
+    "totalSignalsCollected": 685,
     "verifiedUpdates": [
       {
         "movie": "Eetha",
-        "day": 7,
-        "trendScore": 183.58,
+        "day": 8,
+        "trendScore": 155.98,
         "sourcesMatched": [
-          "Pinkvilla",
           "Sacnilk",
+          "Pinkvilla",
           "Bollywood Hungama",
           "Koimoi",
           "Box Office India"
         ],
-        "bmsSignals": 6,
+        "bmsSignals": 3,
         "consensusApplied": true,
         "sampleHeadlines": [
-          "Pinkvilla: Eetha Box Office Collections: Shraddha Kapoor starrer holds steady on Wednesday, mints Rs 45 crore in 6 days",
-          "Pinkvilla: Eetha Box Office Collections: Shraddha Kapoor starrer holds steady on Wednesday, mints ..."
+          "Sacnilk: Eetha Box Office Collection Day 7",
+          "Sacnilk: Eetha Box Office Collection"
         ]
       },
       {
         "movie": "Maatrubhumi",
-        "day": 7,
-        "trendScore": 180.78,
+        "day": 8,
+        "trendScore": 149.78,
         "sourcesMatched": [
-          "Pinkvilla",
           "Sacnilk",
+          "Pinkvilla",
           "Bollywood Hungama",
           "Koimoi"
         ],
-        "bmsSignals": 7,
-        "consensusApplied": true,
+        "bmsSignals": 3,
+        "consensusApplied": false,
         "sampleHeadlines": [
-          "Pinkvilla: Maatrubhumi Box Office Collections: Salman Khan starrer continues to struggle, nets Rs 26 crore in 6 days",
-          "Pinkvilla: Maatrubhumi Box Office Collections: Salman Khan starrer continues to struggle, nets Rs ..."
+          "Sacnilk: Maatrubhumi Box Office Collection Day 7",
+          "Sacnilk: Maatrubhumi Box Office Collection Day 6"
         ]
       },
       {
         "movie": "Vrushakarma",
-        "day": 7,
-        "trendScore": 114.71,
+        "day": 8,
+        "trendScore": 109.46,
         "sourcesMatched": [
-          "Pinkvilla",
           "Sacnilk",
+          "Pinkvilla",
           "Koimoi"
         ],
         "bmsSignals": 0,
-        "consensusApplied": false,
+        "consensusApplied": true,
         "sampleHeadlines": [
-          "Pinkvilla: Vrushakarma India Box Office Collections: Naga Chaitanya’s mystery thriller maintains g...",
-          "Pinkvilla: Vrushakarma Box Office Collections: Naga Chaitanya starrer holds well on Day 2, collect..."
+          "Sacnilk: Vrushakarma Box Office Collection Day 8 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
+          "Sacnilk: 5 Vrushakarma Director Defends AI Shots, Says Budget Would Have Risen By 2-3 Crores"
         ]
       },
       {
         "movie": "Alias Rukmini",
-        "day": 7,
-        "trendScore": 96.64,
+        "day": 8,
+        "trendScore": 87.69,
         "sourcesMatched": [
           "Sacnilk",
           "Koimoi"
@@ -1327,62 +1504,48 @@
         "bmsSignals": 0,
         "consensusApplied": true,
         "sampleHeadlines": [
-          "Sacnilk: Alias Rukmini Box Office Collection Day 7 Updated 1 hr ago · December 10, 2026 at 10:03 PM IST",
-          "Sacnilk: Alias Rukmini Sacnilk Day 7 Live: ₹0.92 Cr today, Total India Net ₹12.44 Cr across 1458 shows"
+          "Sacnilk: Alias Rukmini Box Office Collection Day 8 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
+          "Sacnilk: Alias Rukmini Sacnilk Day 8 Live: ₹0.11 Cr today, Total India Net ₹12.65 Cr across 224 shows"
         ]
       },
       {
         "movie": "Train",
-        "day": 7,
-        "trendScore": 95.85,
+        "day": 8,
+        "trendScore": 89.85,
         "sourcesMatched": [
           "Pinkvilla",
-          "Sacnilk",
-          "Koimoi"
+          "Koimoi",
+          "Sacnilk"
         ],
         "bmsSignals": 0,
-        "consensusApplied": true,
+        "consensusApplied": false,
         "sampleHeadlines": [
           "Pinkvilla: Train Opening Day Box Office Collections: Vijay Sethupathi's action thriller collects R...",
-          "Sacnilk: Train Box Office Collection Day 7 Updated 1 hr ago · December 10, 2026 at 10:03 PM IST"
+          "Koimoi: Train Box Office Day 4: Vijay Sethupathi’s Film Surpasses R Madhavan’s GDN In India - Koimoi"
         ]
       },
       {
         "movie": "Yeh Prem Mol Liya",
-        "day": 14,
-        "trendScore": 87.4,
+        "day": 15,
+        "trendScore": 84.25,
         "sourcesMatched": [
+          "Sacnilk",
           "Pinkvilla",
           "Bollywood Hungama",
-          "Sacnilk",
           "Koimoi",
           "Box Office India"
         ],
         "bmsSignals": 0,
         "consensusApplied": true,
         "sampleHeadlines": [
-          "Pinkvilla: Yeh Prem Mol Liya Opening Week Box Office: Ayushmann Khurrana and Sharvari starrer coll...",
-          "Bollywood Hungama: Yeh Prem Mol Liya Bollywood Hungama Table: Lifetime ₹22.46 Cr"
-        ]
-      },
-      {
-        "movie": "Makkal Kaavalan",
-        "day": 7,
-        "trendScore": 64.25,
-        "sourcesMatched": [
-          "Sacnilk"
-        ],
-        "bmsSignals": 0,
-        "consensusApplied": true,
-        "sampleHeadlines": [
-          "Sacnilk: Makkal Kaavalan Box Office Collection Day 7 Updated 1 hr ago · December 10, 2026 at 10:03 PM IST",
-          "Sacnilk: Makkal Kaavalan Sacnilk Day 7 Live: ₹0.71 Cr today, Total India Net ₹8.58 Cr across 1257 shows"
+          "Sacnilk: 9 Yeh Prem Mol Liya Box Office Collection Day 15",
+          "Pinkvilla: Yeh Prem Mol Liya Opening Week Box Office: Ayushmann Khurrana and Sharvari starrer coll..."
         ]
       },
       {
         "movie": "Aakasamlo Oka Tara",
-        "day": 21,
-        "trendScore": 78.97,
+        "day": 22,
+        "trendScore": 76.65,
         "sourcesMatched": [
           "Sacnilk",
           "Koimoi"
@@ -1390,29 +1553,14 @@
         "bmsSignals": 0,
         "consensusApplied": true,
         "sampleHeadlines": [
-          "Sacnilk: Aakasamlo Oka Tara Box Office Collection Day 21 Updated 1 hr ago · December 10, 2026 at 10:03 PM IST",
-          "Sacnilk: Aakasamlo Oka Tara Sacnilk Day 21 Live: ₹0.34 Cr today, Total India Net ₹51.11 Cr across 678 shows"
-        ]
-      },
-      {
-        "movie": "Hail Mary",
-        "day": 15,
-        "trendScore": 64.04,
-        "sourcesMatched": [
-          "Pinkvilla",
-          "Bollywood Hungama"
-        ],
-        "bmsSignals": 0,
-        "consensusApplied": false,
-        "sampleHeadlines": [
-          "Pinkvilla: Hail Mary Kerala Box Office Collections: Malayalam film holds steadily on Wednesday, gr...",
-          "Bollywood Hungama: Project Hail Mary Bollywood Hungama Table: Lifetime ₹75.097 Cr"
+          "Sacnilk: Aakasamlo Oka Tara Box Office Collection Day 22 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
+          "Sacnilk: 8 Aakasamlo Oka Tara Box Office Collection Day 22"
         ]
       },
       {
         "movie": "Gunmaaster G9",
-        "day": 14,
-        "trendScore": 68.34,
+        "day": 15,
+        "trendScore": 62.06,
         "sourcesMatched": [
           "Pinkvilla",
           "Bollywood Hungama",
@@ -1422,12 +1570,39 @@
         "consensusApplied": true,
         "sampleHeadlines": [
           "Pinkvilla: Gunmaaster G9 Box Office Collections: Emraan Hashmi and Genelia starrer collects Rs 18 ...",
-          "Pinkvilla: Gunmaaster G9 Box Office Collections: Emraan Hashmi starrer turns FLOP, collects Rs 1.5..."
+          "Bollywood Hungama: Gunmaaster G9 Bollywood Hungama Table: Lifetime ₹21.68 Cr"
+        ]
+      },
+      {
+        "movie": "Makkal Kaavalan",
+        "day": 8,
+        "trendScore": 57.12,
+        "sourcesMatched": [
+          "Sacnilk"
+        ],
+        "bmsSignals": 0,
+        "consensusApplied": true,
+        "sampleHeadlines": [
+          "Sacnilk: Makkal Kaavalan Box Office Collection Day 8 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
+          "Sacnilk: Makkal Kaavalan Sacnilk Day 8 Live: ₹0.15 Cr today, Total India Net ₹8.87 Cr across 293 shows"
+        ]
+      },
+      {
+        "movie": "Hail Mary",
+        "day": 16,
+        "trendScore": 51.54,
+        "sourcesMatched": [
+          "Bollywood Hungama"
+        ],
+        "bmsSignals": 0,
+        "consensusApplied": false,
+        "sampleHeadlines": [
+          "Bollywood Hungama: Project Hail Mary Bollywood Hungama Table: Lifetime ₹75.097 Cr"
         ]
       },
       {
         "movie": "O.M Operation Mole",
-        "day": 21,
+        "day": 22,
         "trendScore": 63.69,
         "sourcesMatched": [
           "Bollywood Hungama"
@@ -1440,8 +1615,8 @@
       },
       {
         "movie": "Mayan - Beyond The Shadows",
-        "day": 8,
-        "trendScore": 54.75,
+        "day": 9,
+        "trendScore": 53.25,
         "sourcesMatched": [
           "Sacnilk",
           "Koimoi"
@@ -1449,13 +1624,28 @@
         "bmsSignals": 0,
         "consensusApplied": false,
         "sampleHeadlines": [
-          "Sacnilk: Mayan - Beyond The Shadows Box Office Collection Day 8 Updated 1 hr ago · December 10, 2026 at 10:03 PM IST",
+          "Sacnilk: Mayan - Beyond The Shadows Box Office Collection Day 9 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
           "Koimoi: Mayan - Beyond The Shadows Worldwide Box Office: Less Than 5 Crore Away From Entering Mollywood's Top 10 Grossers Of 2026 - Koimoi"
         ]
       },
       {
+        "movie": "Bouma",
+        "day": 30,
+        "trendScore": 48.38,
+        "sourcesMatched": [
+          "Koimoi",
+          "Pinkvilla"
+        ],
+        "bmsSignals": 0,
+        "consensusApplied": false,
+        "sampleHeadlines": [
+          "Koimoi: Bouma Movie Review: Dileesh Pothan Starrer Beats Second-Screen Syndrome But Fumbles In The Climax! - Koimoi",
+          "Koimoi: Bouma Movie Review: Dileesh Pothan Starrer Beats Second-Screen Syndrome But Fumbles In The Climax! - Koimoi"
+        ]
+      },
+      {
         "movie": "ENE Repeat",
-        "day": 22,
+        "day": 23,
         "trendScore": 44.81,
         "sourcesMatched": [
           "Koimoi"
@@ -1468,8 +1658,8 @@
       },
       {
         "movie": "Bhogi",
-        "day": 14,
-        "trendScore": 44.75,
+        "day": 15,
+        "trendScore": 41.75,
         "sourcesMatched": [
           "Pinkvilla"
         ],
@@ -1481,22 +1671,9 @@
         ]
       },
       {
-        "movie": "Hello Kadhal",
-        "day": 7,
-        "trendScore": 38.14,
-        "sourcesMatched": [
-          "Sacnilk"
-        ],
-        "bmsSignals": 0,
-        "consensusApplied": false,
-        "sampleHeadlines": [
-          "Sacnilk: Hello Kadhal Box Office Collection Day 4 - Sacnilk"
-        ]
-      },
-      {
         "movie": "King of Salangpur",
-        "day": 14,
-        "trendScore": 38.11,
+        "day": 15,
+        "trendScore": 35.11,
         "sourcesMatched": [
           "Bollywood Hungama"
         ],
@@ -1509,7 +1686,7 @@
       },
       {
         "movie": "Itllu Arjuna",
-        "day": 28,
+        "day": 29,
         "trendScore": 32.89,
         "sourcesMatched": [
           "Koimoi"
@@ -1522,31 +1699,72 @@
         ]
       },
       {
-        "movie": "Bouma",
-        "day": 29,
-        "trendScore": 46.88,
-        "sourcesMatched": [
-          "Koimoi",
-          "Pinkvilla"
-        ],
-        "bmsSignals": 0,
-        "consensusApplied": false,
-        "sampleHeadlines": [
-          "Koimoi: Bouma Movie Review: Dileesh Pothan Starrer Beats Second-Screen Syndrome But Fumbles In The Climax! - Koimoi",
-          "Pinkvilla: Bouma Review: Dileesh Pothan, Revathy Sharma led gothic mystery delivers on scary intrigue but fizzles out with climax - Pinkvilla"
-        ]
-      },
-      {
         "movie": "Godzilla Minus Zero",
-        "day": 21,
-        "trendScore": 30.46,
+        "day": 22,
+        "trendScore": 30.51,
         "sourcesMatched": [
           "Bollywood Hungama"
         ],
         "bmsSignals": 0,
+        "consensusApplied": true,
+        "sampleHeadlines": [
+          "Bollywood Hungama: Godzilla Minus Zero Bollywood Hungama Table: Lifetime ₹6.85 Cr"
+        ]
+      },
+      {
+        "movie": "Idupu Kayitham",
+        "day": 1,
+        "trendScore": 69.76,
+        "sourcesMatched": [
+          "Sacnilk",
+          "Pinkvilla"
+        ],
+        "bmsSignals": 0,
+        "consensusApplied": true,
+        "sampleHeadlines": [
+          "Sacnilk: Idupu Kayitham Box Office Collection Day 1 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
+          "Sacnilk: 7 Idupu Kayitham Box Office Collection Day 1"
+        ]
+      },
+      {
+        "movie": "Ganesh: Dust to Stardust",
+        "day": 1,
+        "trendScore": 55.6,
+        "sourcesMatched": [
+          "Koimoi"
+        ],
+        "bmsSignals": 0,
+        "consensusApplied": true,
+        "sampleHeadlines": [
+          "Koimoi: Ganesh: Dust To Stardust Movie Review: Ganesh Acharya's Inspiring Rags-To-Riches Story Elevated By Dazzling Choreography! - Koimoi"
+        ]
+      },
+      {
+        "movie": "Amba",
+        "day": 1,
+        "trendScore": 55.16,
+        "sourcesMatched": [
+          "Sacnilk"
+        ],
+        "bmsSignals": 0,
         "consensusApplied": false,
         "sampleHeadlines": [
-          "Bollywood Hungama: Godzilla Minus Zero Bollywood Hungama Table: Lifetime ₹6.81 Cr"
+          "Sacnilk: 5 Amba Box Office Collection Day 1"
+        ]
+      },
+      {
+        "movie": "Mr Bhaarath",
+        "day": 1,
+        "trendScore": 69.19,
+        "sourcesMatched": [
+          "Sacnilk",
+          "Pinkvilla"
+        ],
+        "bmsSignals": 0,
+        "consensusApplied": true,
+        "sampleHeadlines": [
+          "Sacnilk: Mr Bhaarath Box Office Collection Day 1 Updated 52 min ago · December 11, 2026 at 1:03 PM IST",
+          "Sacnilk: 6 Mr Bhaarath Box Office Collection Day 1"
         ]
       }
     ]
@@ -1814,37 +2032,37 @@
     "Live Theater Occupancy India",
     "BookMyShow Ticket Velocity",
     "Eetha Box Office Collection",
-    "Eetha Day 7 Collection",
+    "Eetha Day 8 Collection",
     "Eetha Worldwide Collection",
     "Eetha India Net",
     "Eetha Advance Booking Today",
     "Eetha Hit or Flop",
     "Maatrubhumi Box Office Collection",
-    "Maatrubhumi Day 7 Collection",
+    "Maatrubhumi Day 8 Collection",
     "Maatrubhumi Worldwide Collection",
     "Maatrubhumi India Net",
     "Maatrubhumi Advance Booking Today",
     "Maatrubhumi Hit or Flop",
     "Vrushakarma Box Office Collection",
-    "Vrushakarma Day 7 Collection",
+    "Vrushakarma Day 8 Collection",
     "Vrushakarma Worldwide Collection",
     "Vrushakarma India Net",
     "Vrushakarma Advance Booking Today",
     "Vrushakarma Hit or Flop",
-    "Alias Rukmini Box Office Collection",
-    "Alias Rukmini Day 7 Collection",
-    "Alias Rukmini Worldwide Collection",
-    "Alias Rukmini India Net",
-    "Alias Rukmini Advance Booking Today",
-    "Alias Rukmini Hit or Flop",
     "Train Box Office Collection",
-    "Train Day 7 Collection",
+    "Train Day 8 Collection",
     "Train Worldwide Collection",
     "Train India Net",
     "Train Advance Booking Today",
     "Train Hit or Flop",
+    "Alias Rukmini Box Office Collection",
+    "Alias Rukmini Day 8 Collection",
+    "Alias Rukmini Worldwide Collection",
+    "Alias Rukmini India Net",
+    "Alias Rukmini Advance Booking Today",
+    "Alias Rukmini Hit or Flop",
     "Yeh Prem Mol Liya Box Office Collection",
-    "Yeh Prem Mol Liya Day 14 Collection",
+    "Yeh Prem Mol Liya Day 15 Collection",
     "Yeh Prem Mol Liya Worldwide Collection"
   ]
 }
